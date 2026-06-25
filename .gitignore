@@ -1,0 +1,7 @@
+venv/
+veritabani_klasoru/
+__pycache__/
+*.pyc
+belge.pdf
+yuklenen.pdf
+.streamlit/
